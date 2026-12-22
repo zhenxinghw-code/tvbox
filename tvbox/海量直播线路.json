@@ -7,39 +7,27 @@
       "source": "更新专用接口"
     },
     {
-      "name": "综合",
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "source": "饭太硬"
+      "name": "Kimentanm",
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "嗷呜"
     },
     {
-      "name": "Kimentanm",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
-      "source": "饭太硬"
+      "name": "综合直播",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang) ",
+      "source": "嗷呜"
     },
     {
       "name": "虎牙一起看",
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
-      "source": "饭太硬"
+      "source": "嗷呜"
     },
     {
       "name": "斗鱼一起看",
       "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
-      "source": "饭太硬"
-    },
-    {
-      "name": "YY轮播",
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "饭太硬"
-    },
-    {
-      "name": "Kimentanm1线",
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
       "source": "嗷呜"
     },
     {
@@ -47,6 +35,24 @@
       "url": "https://sub.ottiptv.cc/bililive.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "嗷呜"
+    },
+    {
+      "name": "YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "ua": "okHttp/Mod-1.5.0.0",
+      "source": "嗷呜"
+    },
+    {
+      "name": "Supprise",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "ua": "",
+      "source": "饭太硬"
+    },
+    {
+      "name": "Kimentanm1线",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "饭太硬"
     },
     {
       "name": "Yoursmile",
